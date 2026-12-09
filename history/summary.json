@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 603,
+      "2026-12-09": 1071,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -388,13 +388,13 @@
     "url": "https://smtp.clouderg.com",
     "icon": "https://icons.duckduckgo.com/ip3/smtp.clouderg.com.ico",
     "slug": "smtp-clouderg-com",
-    "status": "up",
-    "uptime": "95.61%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "95.62%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "76.38%",
-    "time": 802,
+    "time": 803,
     "timeDay": 433,
     "timeWeek": 338,
     "timeMonth": 278,
@@ -516,7 +516,8 @@
       "2026-07-27": 137,
       "2026-07-30": 149,
       "2026-08-03": 330,
-      "2026-08-23": 69
+      "2026-08-23": 69,
+      "2026-12-09": 1
     }
   },
   {
@@ -525,7 +526,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/smtp2.clouderg.com.ico",
     "slug": "smtp2-clouderg-com",
     "status": "down",
-    "uptime": "52.86%",
+    "uptime": "52.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -536,7 +537,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 603,
+      "2026-12-09": 1072,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -920,7 +921,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 603,
+      "2026-12-09": 1072,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
